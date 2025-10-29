@@ -10,7 +10,8 @@ Transform documentation sites into LLM-ready knowledge graphs powered by Gemini 
 
 ## 🚀 Live URLs
 
-- **Sandbox**: https://3000-ikiolelzlw3rq61evybxu-5185f4aa.sandbox.novita.ai
+- **GitHub**: https://github.com/michaelrapoport/WebDistiller
+- **Sandbox Demo**: https://3000-ikiolelzlw3rq61evybxu-5185f4aa.sandbox.novita.ai
 - **Status**: ✅ Active and running
 
 ## ✨ Features
