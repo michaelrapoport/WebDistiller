@@ -267,8 +267,27 @@ npx wrangler pages deploy dist --project-name webapp
 ## 📝 Last Updated
 
 **Date**: 2025-10-29
-**Version**: 1.0.0
-**Status**: ✅ Production-ready MVP
+**Version**: 2.0.0
+**Status**: ✅ Production-ready SaaS Platform
+
+---
+
+## ☕ Support This Project
+
+If you find WebDistiller useful and would like to support its development, consider buying me a coffee! Your support helps keep this project maintained and growing. 🙏
+
+**Crypto Donations**:
+
+- **Bitcoin (BTC)**: `19ZDZWMcUYhwPaHSft7ghB1cuYctBA4VYS`
+- **Ethereum (ETH)**: `0x0714d7d7bdad64cee9da5ce24f7578acf4b861d0`
+- **Tezos (XTZ)**: `tz1bWf2GpN49cxUujBs2rDd852bbDgjKbWWo`
+
+Every contribution is appreciated and helps fund:
+- 🔧 Ongoing maintenance and bug fixes
+- ✨ New feature development
+- 📚 Better documentation
+- 🚀 Infrastructure costs
+- ☕ Coffee for late-night coding sessions!
 
 ---
 
