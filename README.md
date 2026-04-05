@@ -1,4 +1,5 @@
 # 🧠 Knowledge Graph Generator
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Transform documentation sites into LLM-ready knowledge graphs powered by Gemini 2.0 Flash.
 
